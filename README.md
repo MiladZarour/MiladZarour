@@ -1,18 +1,44 @@
 <h1 align="center">Milad Zarour</h1>
-<p align="center"><strong>Automotive Software Engineering · HIL Verification · AI & Developer Tools</strong><br>Gothenburg, Sweden</p>
+<p align="center"><strong>Analysis Software Engineer at Volvo Cars · VCU Test Automation · AI & Developer Tools</strong><br>Gothenburg, Sweden</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/milad-zarour-126767a1"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="mailto:miladzarour@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-26384A?style=flat-square&amp;logo=maildotru&amp;logoColor=white"></a>
-  <a href="https://www.upwork.com/freelancers/miladzarour"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-108A00?style=flat-square&amp;logo=upwork&amp;logoColor=white"></a>
+  <a href="https://www.upwork.com/freelancers/~01eb5c7146b39caa26"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-108A00?style=flat-square&amp;logo=upwork&amp;logoColor=white"></a>
   <a href="https://github.com/MiladZarour?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-26384A?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
+<p align="center">
+  <img alt="Volvo Cars — Analysis Software Engineer" src="https://img.shields.io/badge/Volvo%20Cars-Analysis%20Software%20Engineer-003057?style=for-the-badge">
+  <a href="https://www.termigpt.tech/"><img alt="TermiGPT — Local AI Terminal" src="https://img.shields.io/badge/TermiGPT-Local%20AI%20Terminal-0891B2?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white"></a>
+</p>
+
+I'm an **Analysis Software Engineer at Volvo Cars** in Gothenburg, Sweden, with a background in senior hardware-in-the-loop (HIL) engineering and test leadership. I work at the intersection of embedded automotive software, automated verification, diagnostics and AI-powered developer tools.
+
+## What I'm working on
+
+### Volvo Cars · VCU automation & automotive verification
+
+I develop and maintain automated verification for Vehicle Control Unit (VCU) functionality, with a focus on body control features including child locks, doors, windows and tailgate behavior. My work spans requirements-based testing, HIL test development, signal analysis, failure investigation and continuous integration.
+
+- **Vehicle platforms:** SPA2 test leadership and SPA3 verification support.
+- **Automation:** CANoe, CAPL, vTESTstudio, Python and automated test execution.
+- **Diagnostics & traceability:** CAN, XCP, SystemWeaver, requirements coverage and analysis of ECU behavior.
+- **CI/CD:** Git, Gerrit and continuous integration for reproducible verification.
+
+My earlier automotive experience also includes verification of steering, braking and propulsion systems. This profile describes my professional focus at a high level; proprietary software, internal test data and confidential implementation details are not shared here.
+
+### TermiGPT · Local AI for the terminal
+
+<p align="center">
+  <a href="https://www.termigpt.tech/"><img width="74%" src="./assets/project-termigpt.svg" alt="TermiGPT — local AI-powered developer terminal"></a>
+</p>
+
+I build **[TermiGPT](https://www.termigpt.tech/)**, a local AI terminal assistant designed to turn natural-language requests into reviewable terminal commands and help developers understand errors. It supports offline model use after setup on Windows and Linux.
+
+**[Explore TermiGPT](https://www.termigpt.tech/)** · [How it works](https://www.termigpt.tech/#how-it-works) · [Explore my other projects](#featured-projects)
+
 [![Engineering banner: 16-QAM constellations at 20 dB and 5 dB](./assets/constellation.svg)](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html)
-
-I’m a **senior hardware-in-the-loop (HIL) engineer and test lead**. I turn vehicle requirements into automated tests, investigate complex ECU behavior and help teams reproduce failures across steering, braking, propulsion and body control software.
-
-Beyond automotive verification, I build local AI applications, developer tools, interactive simulations and full-stack products. I value reproducible tests, explainable results and software that solves practical problems.
 
 ## Featured projects
 
