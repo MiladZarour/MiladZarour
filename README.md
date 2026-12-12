@@ -1,30 +1,72 @@
-[![Milad Zarour, Gothenburg, Sweden. Automotive software and developer tools. Two 16-QAM signal plots at 20 dB and 5 dB. Open the simulator.](./assets/constellation.svg)](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html)
+<h1 align="center">Milad Zarour</h1>
+<p align="center"><strong>Automotive Software Engineering · HIL Verification · AI & Developer Tools</strong><br>Gothenburg, Sweden</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/milad-zarour-126767a1"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:miladzarour@hotmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.upwork.com/freelancers/miladzarour"><strong>Upwork</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/MiladZarour?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://www.linkedin.com/in/milad-zarour-126767a1"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:miladzarour@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-26384A?style=flat-square&amp;logo=maildotru&amp;logoColor=white"></a>
+  <a href="https://www.upwork.com/freelancers/miladzarour"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-108A00?style=flat-square&amp;logo=upwork&amp;logoColor=white"></a>
+  <a href="https://github.com/MiladZarour?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-26384A?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
-I'm a **senior hardware-in-the-loop (HIL) engineer and test lead** in Gothenburg, Sweden. I plan test coverage, turn vehicle requirements into automated tests and help teams reproduce failures across steering, braking, propulsion and body control software.
+[![Engineering banner: 16-QAM constellations at 20 dB and 5 dB](./assets/constellation.svg)](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html)
 
-Outside the lab, I build [TermiGPT](https://www.termigpt.tech/), a local AI terminal, and [WaitTime](https://api.termigpt.tech/waittime/), an API that estimates wait times at busy places.
+I’m a **senior hardware-in-the-loop (HIL) engineer and test lead**. I turn vehicle requirements into automated tests, investigate complex ECU behavior and help teams reproduce failures across steering, braking, propulsion and body control software.
 
-> **[Try my OFDM simulator](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html)** · [Source code](https://github.com/MiladZarour/OFDM-Simulator)
->
-> To recreate the banner, leave **16-QAM** selected and lower the signal-to-noise ratio (SNR) from **20 dB** to **5 dB**. Watch the 16 clusters blur together and the bit error count rise.
+Beyond automotive verification, I build local AI applications, developer tools, interactive simulations and full-stack products. I value reproducible tests, explainable results and software that solves practical problems.
 
-## Automotive verification
+## Featured projects
 
-Suppose a test rig simulates a door closing, but the controller still reports it as open. Did the electronic control unit (ECU) receive the signal? Did the response arrive too late? I line up CAN messages, diagnostic logs and test timestamps to find the first unexpected event.
+<p align="center">
+  <a href="https://www.termigpt.tech/"><img width="48%" src="./assets/project-termigpt.svg" alt="TermiGPT — Natural language to terminal commands"></a>
+  <a href="https://github.com/MiladZarour/Python_DLT-viewer"><img width="48%" src="./assets/project-dlt.svg" alt="Python DLT Viewer — Decode, filter and investigate ECU logs"></a>
+</p>
 
-My **[Python DLT Viewer](https://github.com/MiladZarour/Python_DLT-viewer)** lets you filter a Diagnostic Log and Trace (DLT) recording by controller, application, log level or time window. Select a message to compare its decoded contents with the raw bytes.
+<p align="center">
+  <a href="https://api.termigpt.tech/waittime/docs"><img width="48%" src="./assets/project-waittime.svg" alt="WaitTime API — Explore predicted waiting times"></a>
+  <a href="https://github.com/MiladZarour/moment-ai-slow-motion"><img width="48%" src="./assets/project-moment.svg" alt="Moment — GPU-powered slow motion and clip export"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MiladZarour/ProofGarden"><img width="48%" src="./assets/project-proofgarden.svg" alt="ProofGarden — Structured evidence and transparent analysis"></a>
+  <a href="https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html"><img width="48%" src="./assets/project-ofdm.svg" alt="OFDM Simulator — Explore modulation and noisy channels"></a>
+</p>
+
+| Project | Try it / technical details |
+| --- | --- |
+| **TermiGPT** | [Website](https://www.termigpt.tech/) · [How it works](https://www.termigpt.tech/#how-it-works) |
+| **Python DLT Viewer** | [Source code](https://github.com/MiladZarour/Python_DLT-viewer) · [Parser tests](https://github.com/MiladZarour/Python_DLT-viewer/blob/main/tests/test_dlt_message.py) |
+| **WaitTime API** | [API overview](https://api.termigpt.tech/waittime/) · [Quickstart](https://api.termigpt.tech/waittime/api-docs#quickstart) · [Interactive docs](https://api.termigpt.tech/waittime/docs) |
+| **Moment** | [Source code](https://github.com/MiladZarour/moment-ai-slow-motion) · [Frame-timing validation](https://github.com/MiladZarour/moment-ai-slow-motion/blob/main/VALIDATION.md) |
+| **ProofGarden** | [Sample investigation](https://github.com/MiladZarour/ProofGarden/blob/main/examples/suspicious-delivery-message.md) · [Architecture](https://github.com/MiladZarour/ProofGarden/blob/main/docs/architecture.md) |
+| **OFDM Simulator** | [Interactive demo](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html) · [Source code](https://github.com/MiladZarour/OFDM-Simulator) |
+
+## Engineering in motion
+
+<p align="center">
+  <a href="https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html"><img src="./assets/qam-noise.gif" width="720" alt="Animated 16-QAM illustration: stable reference constellation on the left and increasing then decreasing noise on the right"></a>
+</p>
+
+<p align="center"><strong>Clean reference ··· Variable channel noise</strong><br><sub>Synthetic 16-QAM illustration, not a simulator screen recording.</sub></p>
+
+**Try it yourself:** Open the [live OFDM simulator](https://miladzarour.github.io/OFDM-Simulator/ofdm_simulator.html), select 16-QAM and reduce the signal-to-noise ratio from 20 dB to 5 dB. Observe how the clusters spread and the bit error count changes.
+
+## Automotive software verification
+
+| Focus | Engineering practice |
+| --- | --- |
+| HIL & component testing | Requirements analysis, test planning, automated verification |
+| Vehicle communication | CAN, XCP, ECU signals, diagnostic logs |
+| Functional domains | Steering, braking, propulsion, body control |
+| Failure investigation | Correlate CAN messages, DLT logs and test timestamps |
+
+Suppose a test rig simulates a door closing, but the controller still reports it as open. Did the ECU receive the signal? Was its response delayed? I correlate the available evidence to identify the first unexpected event.
+
+My [Python DLT Viewer](https://github.com/MiladZarour/Python_DLT-viewer) filters Diagnostic Log and Trace recordings by controller, application, log level and time window, with access to decoded contents and raw bytes.
 
 <details>
-<summary><strong>Python example · Find timeout warnings and errors from one controller</strong></summary>
+<summary><strong>Technical example · Find ECU timeout warnings and errors</strong></summary>
 
-This example uses the viewer's [filter class](https://github.com/MiladZarour/Python_DLT-viewer/blob/main/core/dlt_filters.py) with a sample controller ID. It scans decoded messages one at a time.
+The example uses a sample ECU ID and the viewer’s [filter class](https://github.com/MiladZarour/Python_DLT-viewer/blob/main/core/dlt_filters.py).
 
 ```python
 from core.dlt_filters import DLTFilter
@@ -42,29 +84,51 @@ def find_timeouts(messages, ecu_id="VCU1"):
 
 </details>
 
-## Full-stack projects and developer tools
-
-| Project | What you can do |
-| --- | --- |
-| **[TermiGPT](https://www.termigpt.tech/)** | Describe a task in plain English, review the command and ask about errors. Run the model offline on Windows or Linux after setup. [See how it works](https://www.termigpt.tech/#how-it-works) |
-| **[WaitTime API](https://api.termigpt.tech/waittime/)** | Estimate a wait, compare nearby places and find a quieter time to visit. [Quickstart](https://api.termigpt.tech/waittime/api-docs#quickstart) · [Interactive docs](https://api.termigpt.tech/waittime/docs) |
-| **[ProofGarden](https://github.com/MiladZarour/ProofGarden)** | Investigate a [sample delivery message](https://github.com/MiladZarour/ProofGarden/blob/main/examples/suspicious-delivery-message.md), record evidence and export a Markdown report. [React and FastAPI architecture](https://github.com/MiladZarour/ProofGarden/blob/main/docs/architecture.md) |
-| **[Moment](https://github.com/MiladZarour/moment-ai-slow-motion)** | Slow down a clip by 2×, 4× or 8× and compare the results with and without AI frame interpolation. [How I tested frame timing](https://github.com/MiladZarour/moment-ai-slow-motion/blob/main/VALIDATION.md) |
-
-I built a **3D jewellery platform** with React, Three.js and Python and deployed it on Hetzner Cloud. I'm exploring **PixCrate**, a marketplace concept for game developers.
-
 ## Engineering toolkit
 
-- **Vehicle testing** · CANoe, CAPL, vTESTstudio, SystemWeaver, XCP, MATLAB and Simulink
-- **Software and automation** · Python, C++, Robot Framework, FastAPI, SQLite, JavaScript and TypeScript
-- **Web and desktop** · React, Vite, Electron, Three.js, Tailwind CSS and Tkinter
-- **DevOps and CI/CD** · Git, GitHub Actions, Docker, Ubuntu, Nginx and PowerShell
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,fastapi,sqlite,vite,electron,threejs,tailwind,docker,git,githubactions,linux,nginx&amp;perline=8" alt="Python, C++, JavaScript, TypeScript, React, FastAPI, SQLite, Vite, Electron, Three.js, Tailwind, Docker, Git, GitHub Actions, Linux and Nginx">
+</p>
+
+| Area | Technologies |
+| --- | --- |
+| **Automotive & HIL** | CANoe · CAPL · vTESTstudio · SystemWeaver · XCP · MATLAB · Simulink |
+| **Software & automation** | Python · C++ · Robot Framework · FastAPI · SQLite · JavaScript · TypeScript |
+| **Web & desktop** | React · Vite · Electron · Three.js · Tailwind CSS · Tkinter |
+| **Infrastructure & CI/CD** | Git · GitHub Actions · Docker · Ubuntu · Nginx · PowerShell |
+
+## Beyond the lab
+
+**Local AI:** TermiGPT focuses on natural-language assistance for terminal tasks; Moment compares conventional slowdown with AI frame interpolation and supports local clip export.
+
+**Full-stack development:** I built a 3D jewellery platform using React, Three.js and Python, deployed on Hetzner Cloud. I’m also exploring PixCrate, a marketplace concept for game developers.
+
+## Technical watchlist
+
+Two external educational videos that provide background on the fields I work in. These are not recordings of my own projects.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=oYps7vT708E"><img width="46%" src="https://i.ytimg.com/vi/oYps7vT708E/mqdefault.jpg" alt="Watch CAN Bus Explained by CSS Electronics on YouTube"></a>
+  <a href="https://www.youtube.com/watch?v=aircAruvnKk"><img width="46%" src="https://i.ytimg.com/vi/aircAruvnKk/mqdefault.jpg" alt="Watch But what is a neural network by 3Blue1Brown on YouTube"></a>
+</p>
+
+| Automotive communication | AI fundamentals |
+| --- | --- |
+| [CAN Bus Explained — CSS Electronics](https://www.youtube.com/watch?v=oYps7vT708E) | [But what is a neural network? — 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk) |
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiladZarour/MiladZarour/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/MiladZarour/MiladZarour/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center"><a href="https://github.com/MiladZarour?tab=repositories"><strong>Browse all repositories</strong></a> · <a href="https://github.com/MiladZarour?tab=overview"><strong>Contribution activity</strong></a></p>
 
 ## Get in touch
 
-Working on a test automation problem or a developer tool? [Email me](mailto:miladzarour@hotmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/milad-zarour-126767a1). I speak Arabic (native), Swedish (fluent) and English (professional).
+Interested in automotive software verification, test automation, local AI or developer tools? [Email me](mailto:miladzarour@hotmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/milad-zarour-126767a1).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiladZarour/MiladZarour/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Animation of a snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/MiladZarour/MiladZarour/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+**Languages:** Arabic (native) · Swedish (fluent) · English (professional).
